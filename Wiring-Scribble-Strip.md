@@ -8,3 +8,6 @@ On the I2C OLED display:
 * **SCL** goes to Arduino **A5**
 
 ![Arduino wiring Oled](https://i.imgur.com/BVt8Kl5.png)
+
+***
+* Read more at https://learn.adafruit.com/monochrome-oled-breakouts/arduino-library-and-examples
