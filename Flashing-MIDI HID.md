@@ -32,7 +32,6 @@ To flash your Arduino HIDuino, you need to plug the USB cable, then set your Ard
 
 _Your arduino is now in DFU mode_
 
-***
 
 ### Flash your Arduino!
 
@@ -40,5 +39,10 @@ Use _dfu-programmer_ to load the new firmware.
 
 Once your Arduino is flashed, you won't be able to upload code to it via the Arduino USB port, you will need to do it via the ISP programmer only.
 
+***
+
+### Ressources
+
+* Read more about dfu-programming : https://www.arduino.cc/en/Hacking/DFUProgramming8U2
 
 
