@@ -8,7 +8,7 @@ If data transmitted or received is bigger than 3 bytes, the MCP will use SysEx, 
 All byte are transmitted in Hex format (something like 0xF0, 0x6C and so one). For readability, all this bytes will be 
 written without the '0x' notation.
 
-This is inspired by (LogicControl Manual)[http://stash.reaper.fm/2063/LogicControl_EN.pdf]
+This is inspired by [Logic Control Manual](http://stash.reaper.fm/2063/LogicControl_EN.pdf).
 
 ### SysEx format
 
@@ -25,18 +25,15 @@ As describe in the marual, this header will be simplified as <hdr> in this docum
 
 DAW -> controller
 
-Every LCD message start with the header <hdr> followed by the 0x12 byte.
-
-Then the next byte tells the position to display the text.
-
-We get the actual text (mostly 6 chars)
-
-Finally, the SysEx ends with a 0xF7 byte
+* Every LCD message start with the header <hdr> followed by the 0x12 byte.
+* Then the next byte tells the position to display the text.
+* We get the actual text (mostly 6 chars)
+* Finally, the SysEx ends with a 0xF7 byte
 
 Example:
 
     F0 00 00 66 00 12 38 ***4C 35 30 52 35 30 20*** FC
-    <hdr>         |   \_position                     \_end of SysEx
+     <hdr>         |   \_position                     \_end of SysEx
               LCD message
 
 
@@ -50,7 +47,7 @@ Each position on the screen is identified by an offset:
 * From 38 to 6F (56 values) for the second line 
 
 So the LCD screens could be represented like this:
-TODO: image
+![LCD](http://i.imgur.com/Dh8LDwu.png)
 
 In my example SysEx, the 0x38 byte following the 0x12 one, means that the text will be displayed on the 2nd line, first character.
 
@@ -64,7 +61,7 @@ In Arduino code, a simple _display.write()_ will convert Hex value to Char.
     So 4C 35 30 52 35 30 20
     is  L  5  0  R  5  0      
 
-So we got a PAN message : L50R50 to display on the second line!
+So we got a PAN message : **L50R50** to display on the second line!
 
 
 
