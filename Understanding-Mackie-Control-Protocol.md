@@ -63,5 +63,7 @@ In Arduino code, a simple _display.write()_ will convert Hex value to Char.
 
 So we got a PAN message : **L50R50** to display on the second line!
 
+![text on second line](http://i.imgur.com/oAMDVcw.png)
+
 
 
